@@ -1,0 +1,98 @@
+// Vowel Heist — the word list. Every entry was written by hand for this game:
+// a common English word, 4–9 letters, with one short clue. No trademarks, no names
+// of commercial games, no copied lists. Each word must contain at least one vowel
+// (the thieves only steal vowels, so a vowel-less word would have nothing to steal).
+export const WORDS = [
+  { word: 'APPLE', clue: 'A fruit that keeps the doctor away' },
+  { word: 'BRAVE', clue: 'Not afraid' },
+  { word: 'CLOUD', clue: 'It floats and brings rain' },
+  { word: 'DANCE', clue: 'Move to music' },
+  { word: 'EAGLE', clue: 'A bird of prey with keen eyes' },
+  { word: 'FLAME', clue: 'The visible part of a fire' },
+  { word: 'GRAPE', clue: 'Small fruit used to make wine' },
+  { word: 'HEART', clue: 'It beats in your chest' },
+  { word: 'IVORY', clue: 'White material from elephant tusks' },
+  { word: 'JUMBO', clue: 'Very large' },
+  { word: 'KOALA', clue: 'Australian tree-climbing marsupial' },
+  { word: 'LEMON', clue: 'Sour yellow citrus' },
+  { word: 'MAGIC', clue: 'Tricks that seem impossible' },
+  { word: 'NIGHT', clue: 'When the sun is down' },
+  { word: 'OCEAN', clue: 'Vast body of salt water' },
+  { word: 'PIANO', clue: 'Instrument with black and white keys' },
+  { word: 'QUEEN', clue: 'A royal ruler, female' },
+  { word: 'RIVER', clue: 'Water flowing to the sea' },
+  { word: 'SNAKE', clue: 'Legless reptile' },
+  { word: 'TIGER', clue: 'Striped big cat' },
+  { word: 'UNCLE', clue: "Your parent's brother" },
+  { word: 'VIVID', clue: 'Bright and strong in colour' },
+  { word: 'WHALE', clue: 'Largest animal in the sea' },
+  { word: 'YOUTH', clue: 'The early years of life' },
+  { word: 'ZEBRA', clue: 'Striped horse-like animal' },
+  { word: 'ANCHOR', clue: 'Keeps a ship in place' },
+  { word: 'BRIDGE', clue: 'It spans a river' },
+  { word: 'CASTLE', clue: "A king's fortified home" },
+  { word: 'DESERT', clue: 'Dry sandy place' },
+  { word: 'ENGINE', clue: 'It powers a car' },
+  { word: 'FOREST', clue: 'Dense area of trees' },
+  { word: 'GARDEN', clue: 'Where flowers grow' },
+  { word: 'HARBOR', clue: 'Sheltered place for ships' },
+  { word: 'ISLAND', clue: 'Land surrounded by water' },
+  { word: 'JACKET', clue: 'You wear it to keep warm' },
+  { word: 'KITTEN', clue: 'A baby cat' },
+  { word: 'LADDER', clue: 'You climb it to reach high places' },
+  { word: 'MIRROR', clue: 'It shows your reflection' },
+  { word: 'NATURE', clue: 'The world outside, wild and green' },
+  { word: 'ORANGE', clue: 'Citrus fruit and a colour' },
+  { word: 'PENCIL', clue: 'You write with it' },
+  { word: 'QUARTZ', clue: 'A hard crystal mineral' },
+  { word: 'ROCKET', clue: 'It blasts into space' },
+  { word: 'SUNSET', clue: 'The sun going down' },
+  { word: 'TRAVEL', clue: 'Go from place to place' },
+  { word: 'UMBRELLA', clue: 'Keeps you dry in rain' },
+  { word: 'VOYAGE', clue: 'A long journey by sea' },
+  { word: 'WINDOW', clue: 'Glass you look through' },
+  { word: 'YELLOW', clue: 'Colour of the sun' },
+  { word: 'ZIPPER', clue: 'It closes your jacket' },
+  { word: 'BANANA', clue: 'Curved yellow fruit' },
+  { word: 'CAMERA', clue: 'It takes photos' },
+  { word: 'DOLPHIN', clue: 'Clever sea mammal' },
+  { word: 'ELEPHANT', clue: 'Huge animal with a trunk' },
+  { word: 'FALCON', clue: 'Swift hunting bird' },
+  { word: 'GUITAR', clue: 'Six-string instrument' },
+  { word: 'HONEY', clue: 'Sweet stuff bees make' },
+  { word: 'ICEBERG', clue: 'Floating mountain of ice' },
+  { word: 'JUNGLE', clue: 'Dense tropical forest' },
+  { word: 'LANTERN', clue: 'A portable light' },
+  { word: 'MEADOW', clue: 'Grassy field with flowers' },
+  { word: 'NUGGET', clue: 'Small lump of gold' },
+  { word: 'OCTOPUS', clue: 'Eight-armed sea creature' },
+  { word: 'PIRATE', clue: 'Sails the seas seeking treasure' },
+  { word: 'QUIVER', clue: 'Tremble, or a case for arrows' },
+  { word: 'RAINBOW', clue: 'Colours after rain' },
+  { word: 'SADDLE', clue: 'Seat on a horse' },
+  { word: 'TEMPLE', clue: 'A place of worship' },
+  { word: 'UNICORN', clue: 'Mythical horse with one horn' },
+  { word: 'VOLCANO', clue: 'Mountain that erupts' },
+  { word: 'WALNUT', clue: 'A wrinkled edible nut' },
+  { word: 'YOGURT', clue: 'Cultured milk food' },
+  { word: 'ZIGZAG', clue: 'Sharp turns back and forth' },
+  { word: 'BISCUIT', clue: 'Small baked snack' },
+  { word: 'COCONUT', clue: 'Hairy tropical fruit' },
+  { word: 'DIAMOND', clue: 'Hardest gemstone' },
+  { word: 'ECHO', clue: 'Sound bouncing back' },
+  { word: 'FOSSIL', clue: 'Ancient remains in rock' },
+  { word: 'GLACIER', clue: 'Slow river of ice' },
+  { word: 'HORIZON', clue: 'Where sky meets earth' },
+];
+
+export const VOWELS = ['A', 'E', 'I', 'O', 'U'];
+
+/** The vowels of a word, in order — the letters the thieves stole. */
+export function vowelsOf(word) {
+  return [...word].filter((ch) => VOWELS.includes(ch));
+}
+
+/** The consonant skeleton of a word: vowels replaced by '_' so the player sees the frame. */
+export function skeletonOf(word) {
+  return [...word].map((ch) => (VOWELS.includes(ch) ? '_' : ch)).join('');
+}
